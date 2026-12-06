@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#214b3d">
+
+    <title>من بردية لبرمجة</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header id="home">
+    <div class="container">
+
+        <div class="topbar">
+            <a class="logo" href="#home">
+                <span>𓂀</span> من بردية لبرمجة
+            </a>
+
+            <a class="navlink" href="#report">
+                طلب المساعدة
+            </a>
+        </div>
+
+        <div class="hero">
+
+            <div class="hero-copy">
+
+                <div class="kicker">
+                    مبادرة لنشر الأمان والاحترام داخل المدرسة
+                </div>
+
+                <h1>
+                    صوتك مهم..<br>
+                    وحقك تعيش بأمان
+                </h1>
+
+                <p>
+                    مساحة آمنة تساعدك توصل صوتك وتطلب المساندة
+                    عند مواجهة أي مشكلة.
+                    معًا نقدر نصنع بيئة مدرسية يسودها الاحترام والتعاون.
+                </p>
+
+                <a class="cta" href="#report">
+                    احكي لنا.. إحنا بنسمعك
+                </a>
+
+            </div>
+
+            <div class="hero-art">
+                <div class="feather">𓆄</div>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="eyebrow">رسالتنا</div>
+
+            <h2>كل طالب يستحق الاحترام</h2>
+
+            <p>
+                مش لازم تواجه مشكلتك لوحدك.
+                طلب المساعدة خطوة شجاعة.
+            </p>
+
+        </div>
+
+        <div class="cards">
+
+            <article class="card">
+
+                <div class="icon">🛡️</div>
+
+                <h3>الأمان حقك</h3>
+
+                <p>
+                    من حقك تتعلم وتشارك في أنشطة المدرسة
+                    من غير خوف أو إهانة أو تهديد.
+                </p>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="icon">🤝</div>
+
+                <h3>مش لوحدك</h3>
+
+                <p>
+                    الأخصائي الاجتماعي موجود للاستماع إليك
+                    ومساعدتك في الوصول لحل مناسب.
+                </p>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="icon">🌿</div>
+
+                <h3>الاحترام مسؤوليتنا</h3>
+
+                <p>
+                    كل كلمة طيبة وموقف داعم يساهم في
+                    جعل المدرسة مكانًا أفضل للجميع.
+                </p>
+
+            </article>
+
+        </div>
+    </div>
+
+</section>
+
+
+<section class="quote">
+
+    <div class="container">
+
+        <div class="symbol">𓆄</div>
+
+        <p>
+            ريشة ماعت رمز العدل والتوازن..
+            خلّي الاحترام هو اللي يجمعنا.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="report-section" id="report">
+
+    <div class="container">
+
+        <div class="form-wrap">
+
+            <div class="form-head">
+
+                <div class="symbol">𓆄</div>
+
+                <h2>عندك مشكلة؟ إحنا بنسمعك</h2>
+
+                <p>
+                    أيًا كانت المشكلة، تقدر تطلب المساعدة.
+                    املأ النموذج التالي حتى يتمكن المسؤول المختص
+                    من فهم الموقف ومساعدتك.
+                </p>
+
+            </div>
+
+
+            <form id="reportForm">
+
+                <label for="studentName">
+                    اسم الطالب
+                </label>
+
+                <input
+                    id="studentName"
+                    name="studentName"
+                    type="text"
+                    maxlength="100"
+                    required
+                    placeholder="اكتب اسمك"
+                >
+
+
+                <label for="studentClass">
+                    الفصل
+                </label>
+
+                <input
+                    id="studentClass"
+                    name="studentClass"
+                    type="text"
+                    maxlength="20"
+                    required
+                    placeholder="مثال: 1/1"
+                >
+
+
+                <label for="problemType">
+                    نوع المشكلة
+                </label>
+
+                <select
+                    id="problemType"
+                    name="problemType"
+                    required
+                >
+
+                    <option value="">
+                        اختر نوع المشكلة
+                    </option>
+
+                    <option>
+                        تنمر (لفظي أو جسدي أو اجتماعي أو إلكتروني)
+                    </option>
+
+                    <option>
+                        مشكلة مع زميل أو مجموعة من الزملاء
+                    </option>
+
+                    <option>
+                        مشكلة مع معلم أو أحد العاملين بالمدرسة
+                    </option>
+
+                    <option>
+                        مشكلة دراسية أو صعوبة في التعلم
+                    </option>
+
+                    <option>
+                        مشكلة نفسية أو شعور بالقلق أو الحزن
+                    </option>
+
+                    <option>
+                        مشكلة أسرية أو اجتماعية تؤثر عليّ
+                    </option>
+
+                    <option>
+                        مشكلة تتعلق بالأمان أو التهديد
+                    </option>
+
+                    <option>
+                        مشكلة أخرى
+                    </option>
+
+                </select>
+
+
+                <label for="problem">
+                    احكي لنا عن المشكلة
+                </label>
+
+                <textarea
+                    id="problem"
+                    name="problem"
+                    maxlength="5000"
+                    required
+                    placeholder="اكتب ما حدث، وأين ومتى حدث، وما المساعدة التي تحتاجها..."
+                ></textarea>
+
+                <div class="hint">
+                    اكتب التفاصيل التي تشعر بالراحة في مشاركتها فقط.
+                </div>
+
+
+                <div class="privacy">
+
+                    سيتم التعامل مع البلاغ بسرية من خلال المسؤولين
+                    المخولين في المدرسة.
+
+                    إذا كنت في خطر مباشر، توجّه فورًا إلى الأخصائي
+                    الاجتماعي أو إدارة المدرسة ولا تنتظر إرسال النموذج.
+
+                </div>
+
+
+                <button
+                    class="submit"
+                    id="submitBtn"
+                    type="submit"
+                >
+                    إرسال طلب المساعدة
+                </button>
+
+
+                <div
+                    id="formMessage"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+            </form>
+
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="container">
+
+        <div class="f-logo">
+            𓂀 من بردية لبرمجة
+        </div>
+
+        <p>
+            معًا ننشر الوعي، ونساند الطلاب،
+            ونبني بيئة مدرسية آمنة للجميع.
+        </p>
+
+        <small>
+            ريشة ماعت · العدل · الاحترام · الأمان
+        </small>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
